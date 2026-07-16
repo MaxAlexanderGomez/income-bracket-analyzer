@@ -1,4 +1,4 @@
-# HW4_MaxGomez
+# MaxGomez
 
 # Setting up counters for each income bracket
 count1 = 0
